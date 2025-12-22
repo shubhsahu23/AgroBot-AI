@@ -34,9 +34,6 @@ Farmers can plan missions, admins approve them, robots execute tasks, and AI rec
 - Risk analysis
 
 ---
-##  🖥️Screenshots
-
----
 
 ## 🛠️ Tech Stack
 
